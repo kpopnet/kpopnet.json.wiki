@@ -1,1 +1,3 @@
-Welcome to the kpopnet.json wiki!
+## How to search
+
+Coming soon
