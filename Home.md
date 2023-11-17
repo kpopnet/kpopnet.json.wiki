@@ -14,6 +14,9 @@ You current sorts are saved in URL and have higher priority other saved ones. To
 
 * Press `Ctrl+k` on any page to go to search
 * Press `Ctrl+Left` or `Ctrl+Right` to switch between tabs
+* In JQ input:
+  * `Enter` to search
+  * `Up` or `Down` to navigate search history
 
 ## JQ
 
