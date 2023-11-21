@@ -61,7 +61,7 @@ You current sorts are saved in URL and have higher priority other saved ones. To
 
 ## JQ
 
-It's also possible to search with a powerful JQ filter syntax, full documentation is available [here](https://jqlang.github.io/jq/manual/). Also check the [tutorial](https://jqlang.github.io/jq/tutorial/). The structure of the JSON being matched is available [here](https://github.com/kpopnet/kpopnet.json/blob/master/kpopnet.d.ts).
+On Filter tab you can search using a powerful JQ filter syntax, full documentation is available [here](https://jqlang.github.io/jq/manual/). Also check the [tutorial](https://jqlang.github.io/jq/tutorial/). The structure of the JSON being matched is available [here](https://github.com/kpopnet/kpopnet.json/blob/master/kpopnet.d.ts).
 
 Any `"id"` fields in the output are matched with the corresponding idol/group so you can see a nice preview of your search results without having to output all the info with JQ manually.
 
