@@ -1,6 +1,45 @@
 ## How to search
 
-Coming soon
+By default fuzzy matching is used, including all possible names of the idols and the groups. On the Groups tab only group names are matched. The more symbols/words you add, the more it narrows down the search.
+
+* `oh`: match all idols/groups which contain `oh`
+* `oh arin`: matches `Arin` from `Oh My Girl` because `oh` can be matched with the group name and `arin` with the idol name
+* `oh my girl arin` and `arin ohmygirl` work too
+* but `ohmygirlarin` doesn't
+
+## Props match
+
+You can match also specific info of the idol/group profile with the props match queries. The syntax is `prop1: match this prop2: match that`. Multiple props are combined as with AND logical operator.
+
+The same syntax is used when you click on fields of items in the search results, so you can learn how to do those searches.
+
+You can also combine exact props matching with fuzzy searching. Examples:
+
+* `oh`: match all idols/groups which contain `oh`
+* `oh w:47`: same but also idols who weight 47 kg
+* `oh w:47 d:1999`: same but who was also born in 1999
+
+Possible props on Idols tab:
+
+* `n`: idol name
+* `g`: group name
+* `c`: company name
+* `d`: birth date
+* `a`: age
+* `dd`: debut date
+* `da`: debut was X years ago
+* `h`: idol height
+* `w`: idol weight
+
+On Groups tab:
+
+* `g`: group name
+* `c`: company name
+* `dd`: debut date
+* `da`: debut was X years ago
+* `dbd`: disband date
+* `dba`: disband was X years ago
+* `m`: number of members
 
 ## Sorting
 
