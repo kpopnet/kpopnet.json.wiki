@@ -4,7 +4,7 @@ This is a help guide on features of the [kpopnet](https://net.kpop.re/) web app.
 
 By default fuzzy matching is used, including all possible names of the idols and the groups. On the Groups tab only group names are matched. The more symbols/words you add, the more it narrows down the search.
 
-* `oh`: match all idols/groups which contain `oh`
+* `oh`: match all idols and idols from groups which contain `oh` in their name
 * `oh arin`: matches `Arin` from `Oh My Girl` because `oh` can be matched with the group name and `arin` with the idol name
 * `oh my girl arin` and `arin ohmygirl` work too
 * but `ohmygirlarin` doesn't
