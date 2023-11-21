@@ -1,4 +1,8 @@
-## How to search
+# kpopnet
+
+This is a help guide on features of the [kpopnet](https://net.kpop.re/) web app. You should be able to find out how to use the interface on your own, but there're also some advanced features worth mentioning.
+
+## Search
 
 By default fuzzy matching is used, including all possible names of the idols and the groups. On the Groups tab only group names are matched. The more symbols/words you add, the more it narrows down the search.
 
@@ -7,7 +11,7 @@ By default fuzzy matching is used, including all possible names of the idols and
 * `oh my girl arin` and `arin ohmygirl` work too
 * but `ohmygirlarin` doesn't
 
-## Props match
+## Search props
 
 You can match also specific info of the idol/group profile with the props match queries. The syntax is `prop1: match this prop2: match that`. Multiple props are combined as with AND logical operator.
 
@@ -59,4 +63,19 @@ You current sorts are saved in URL and have higher priority other saved ones. To
 
 ## JQ
 
-Coming soon
+It's also possible to search with a powerful JQ filter syntax, full documentation available [here](https://jqlang.github.io/jq/manual/). Also check the [tutorial](https://jqlang.github.io/jq/tutorial/). The structure of the JSON being matched is available [here](https://github.com/kpopnet/kpopnet.json/blob/master/kpopnet.d.ts).
+
+Any `"id"` fields in the output are matched with the corresponding idol/group so you can see a nice preview of your search results without having to output all the info with JQ manually.
+
+Some example queries:
+
+* **First 5 idols:** `.idols[:5]`  
+  This will just get first 5 items of the idols array, and also display matched idols.
+* **Average height:** `[.idols[].height | select(. != null)] | add/length`  
+  This will read height property of every idol, select non nulls and divide their sum by the number of the elements, i.e. return average.
+* **Common names:** `.idols | group_by(.real_name_original)[] | select(length>=4)`  
+  This will put idols with the same real name into sub-arrays, and then select those arrays with more than 3 idols. I.e. it will show names which are shared at least between 4 different idols.
+* **Long group names:** `.groups | sort_by(.name | -length)[:5]`  
+  This will just sort groups by the name in reversed order and display top 5 results. Those groups will also be displayed as matched.
+* **Debuts per year:** `.groups | group_by(.debut_date[:4]) | sort_by(-length)[] | "\(.[0].debut_date[:4]): \(length)"`  
+  Groups idols by debut year (first 4 symbols of the debut_date field), sort in reversed order by the length of the sub-array, then string interpolate only year and number of groups in each sub-array. No groups profiles will be displayed because we didn't include `id` field in the output.
