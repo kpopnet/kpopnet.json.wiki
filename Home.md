@@ -11,7 +11,7 @@ By default fuzzy matching is used, including all possible names of the idols and
 
 ## Search props
 
-You can match also specific info of the idol/group profile with the props match queries. The syntax is `prop1: match this prop2: match that`. Multiple props are combined as with AND logical operator.
+You can also match specific info of the idol/group profile with the prop match queries. The syntax is `prop1: match this prop2: match that`. Multiple props are combined as with AND logical operator.
 
 The same syntax is used when you click on fields of items in the search results, so you can learn how to do those searches.
 
