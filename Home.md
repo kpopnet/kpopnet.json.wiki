@@ -18,8 +18,8 @@ The same syntax is used when you click on fields of items in the search results,
 You can also combine exact props matching with fuzzy searching. Examples:
 
 * `oh`: match all idols/groups which contain `oh`
-* `oh w:47`: same but also idols who weight 47 kg
-* `oh w:47 d:1999`: same but who was also born in 1999
+* `oh w:47`: same but only idols who weight 47 kg
+* `oh w:47 d:1999`: same but who was born in 1999
 
 Possible props on Idols tab:
 
