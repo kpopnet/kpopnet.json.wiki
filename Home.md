@@ -1,6 +1,6 @@
 This is a help guide on features of the [kpopnet](https://net.kpop.re/) web app. You should be able to find out how to use the interface on your own, but there're also some advanced features worth mentioning.
 
-# Search
+## Search
 
 By default fuzzy matching is used, including all possible names of the idols and the groups. On the Groups tab only group names are matched. The more symbols/words you add, the more it narrows down the search.
 
@@ -9,7 +9,7 @@ By default fuzzy matching is used, including all possible names of the idols and
 * `oh my girl arin` and `arin ohmygirl` work too
 * but `ohmygirlarin` doesn't
 
-# Search props
+## Search props
 
 You can match also specific info of the idol/group profile with the props match queries. The syntax is `prop1: match this prop2: match that`. Multiple props are combined as with AND logical operator.
 
@@ -43,7 +43,7 @@ On Groups tab:
 * `dba`: disband was X years ago
 * `m`: number of members
 
-# Sorting
+## Sorting
 
 You can select any combination of sorts for idol/group item lists, in ascending or descending order.
 It's possible to reorder sorts by dragging sort options.
@@ -51,7 +51,7 @@ You can also set default sorts by clicking the save icon.
 
 You current sorts are saved in URL and have higher priority other saved ones. To clear saved sorts press the revert button. To clear current unsaved sorts you can press the Home icon.
 
-# Shortcuts
+## Shortcuts
 
 * Press `Ctrl+k` on any page to go to search
 * Press `Ctrl+Left` or `Ctrl+Right` to switch between tabs
@@ -59,7 +59,7 @@ You current sorts are saved in URL and have higher priority other saved ones. To
   * `Enter` to search
   * `Up` or `Down` to navigate search history
 
-# JQ
+## JQ
 
 It's also possible to search with a powerful JQ filter syntax, full documentation available [here](https://jqlang.github.io/jq/manual/). Also check the [tutorial](https://jqlang.github.io/jq/tutorial/). The structure of the JSON being matched is available [here](https://github.com/kpopnet/kpopnet.json/blob/master/kpopnet.d.ts).
 
