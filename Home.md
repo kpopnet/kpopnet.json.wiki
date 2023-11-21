@@ -76,4 +76,4 @@ Some example queries:
 * **Long group names:** `.groups | sort_by(.name | -length)[:5]`  
   This will just sort groups by the name in reversed order and display top 5 results. Those groups will also be displayed in the matched items output.
 * **Debuts per year:** `.groups | group_by(.debut_date[:4]) | sort_by(-length)[] | "\(.[0].debut_date[:4]): \(length)"`  
-  Groups idols by debut year (first 4 symbols of the debut_date field), sort in reversed order by the length of the sub-array, then string interpolate only year and number of groups in each sub-array. No groups profiles will be displayed because we didn't include `id` field in the output.
+  Group by debut year (first 4 symbols of the debut_date field), sort in reversed order by the length of the sub-array, then output year and number of groups in each sub-array. No groups profiles will be displayed because we didn't include `id` field in the output.
