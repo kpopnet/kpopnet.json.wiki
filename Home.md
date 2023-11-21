@@ -1,5 +1,3 @@
-# kpopnet
-
 This is a help guide on features of the [kpopnet](https://net.kpop.re/) web app. You should be able to find out how to use the interface on your own, but there're also some advanced features worth mentioning.
 
 ## Search
