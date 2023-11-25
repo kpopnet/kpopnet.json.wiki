@@ -79,3 +79,7 @@ Example queries:
   Group by debut year (first 4 symbols of the debut_date field), sort in reversed order by the length of sub-array, then output year and number of groups in each sub-array. No groups profiles will be displayed because we didn't include `id` field in the output.
 
 You can find more examples [here](https://github.com/orgs/kpopnet/discussions/4).
+
+## Plot
+
+Coming soon
