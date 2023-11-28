@@ -90,3 +90,5 @@ You can also customize plotting data with filters like:
 
 * `[.idols[] | select(.weight != null) | . + {"weight": (.weight*2.205)}]`  
   Here we selected idols which have weight information in their profile and transformed KG into LBS units. That updated weight data will be displayed on a plot.
+
+You can find more examples [here](https://github.com/orgs/kpopnet/discussions/5).
