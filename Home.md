@@ -82,4 +82,11 @@ You can find more examples [here](https://github.com/orgs/kpopnet/discussions/4)
 
 ## Plot
 
-Coming soon
+On Plot tab you can visualize results of the JQ filter with a plot. For simple plots just the basic `.idols`/`.groups` filters are enough which return all Idol/Group items correspondingly.
+
+By default Idol plot will use weight/height fields for axes and Group plot will use debut_date/members.
+
+You can also customize plotting data with filters like:
+
+* `[.idols[] | select(.weight != null) | . + {"weight": (.weight*2.205)}]`  
+  Here we selected idols which have weight information in their profile and transformed KG into LBS units. That updated weight data will be displayed on a plot.
